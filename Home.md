@@ -1,2 +1,3 @@
-tu backsop gotu http://localhost:8080/backup/now
-plase make fulder in C drover namede "DatabaseBackup" or backup no work
+You have to create a folder for the databasebackups  C:/DatabaseBackup where the sql dumps will be stored.
+
+To backup the database go to http://localhost:8080/backup/now
